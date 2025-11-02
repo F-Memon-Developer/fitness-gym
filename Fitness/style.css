@@ -1,0 +1,121 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: 'Baloo Bhai';
+     color: white;
+     margin: 0;
+     padding: 0;
+     background-image: url('./img.jpg');
+     background-size: cover;
+     background-position: center;
+ }
+
+ .left {
+     display: inline-block;
+     position: absolute;
+     left: 18px;
+     top: 14px;
+ }
+
+ .left img {
+     width: 100px;
+ }
+
+ .left div {
+     text-align: center;
+     font-size: 25px;
+ }
+
+ .mid {
+     display: block;
+     width: 70%;
+     margin: 20px auto;
+
+ }
+
+ .right {
+     position: absolute;
+     right: 34px;
+     top: 20px;
+     display: inline-block;
+ }
+
+ .navbar {
+     display: inline-block;
+ }
+
+ .navbar li {
+     display: inline-block;
+     font-size: 25px;
+ }
+
+ .navbar li a {
+     color: white;
+     text-decoration: none;
+     padding: 34px 23px;
+ }
+
+ .navbar li a:hover,
+ .navbar li a.active {
+     text-decoration: underline;
+     color: gray;
+
+ }
+
+ .btn {
+     font-family: 'Baloo Bhai';
+     margin: 0 9px;
+     background-color: black;
+     color: white;
+     padding: 4px 14px;
+     border: 2px solid gray;
+     border-radius: 10px;
+     font-size: 20px;
+     cursor: pointer;
+     transition: all 1s ease;
+ }
+
+ .btn:hover {
+     color: black;
+     background-color: white;
+ }
+
+ .container {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     border: 2px solid white;
+     padding: 20px;
+     width: 50%;
+     position: absolute;
+     left: 25%;
+     top: 20%;
+     border-radius: 30px;
+     position: fixed;
+ }
+
+ .form-group input {
+     font-family: 'Baloo Bhai';
+     text-align: center;
+     width: 100%;
+     padding: 5px;
+     border: 2px solid black;
+     margin: 8px auto;
+     font-size: 20px;
+     border-radius: 8px;
+ }
+
+ .container h1 {
+     text-align: center;
+ }
+
+ .container button {
+     display: block;
+     width: 80%;
+     margin: 20px auto;
+ }
